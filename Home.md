@@ -5,7 +5,7 @@
 
 ## Purpose
 
-`David` is a ready-to-deploy `Telegram` Chat Bot App, extendable with a user-defined plugins.
+`David` is a ready-to-deploy archetype `Telegram` Chat Bot App, extendable with a user-defined plugins.
 
 ## In short
 
@@ -17,14 +17,15 @@ The changes you do in the Plugins reflect in the chat immediately - you don't ne
 
 This saves a lot of time and makes development more visualized.
 
-`David` also comes with a pre-packaged amenities as well as its own features which help to address frequently used scenarios.
+> `David` comes pre-packaged and pre-configured to address typical use cases.
 
 ## Features
 
-- SRE/DevOps
-  - Deployment friendly - `David` is Spring Boot Application fully packaged and ready to be deployed
+`David` provides the following additional features:
+
+- Operational
+  - Deployment friendly - `David` is Spring Boot Application ready for Cloud deployment (e.g. Heroku)
   - DB friendly - `David` comes with JPA support onboard
-  - Cloud-native - `David` provides extendable Push REST API
   - Logging - another pain point of `TelegramBots` users, though improved in latest versions (SLF4J) support. Yet `David` takes it to another level using [BlackBox](https://github.com/INFINITE-TECHNOLOGY/BLACKBOX) - you *won't even have to write logging code* yourself in plugins - it is added automatically.
 - Development & built-in features\
     `David` already supports essential routines: 
@@ -34,6 +35,7 @@ This saves a lot of time and makes development more visualized.
   - User registration - `David` provides user repository with generic KYC attributes
 - Business
   - Rapid requirement implementation using scripted language (Groovy)
+  - Push Notifications - `David` provides extendable Push REST API, which help to pro-actively communicate with your bot users
   - Integration with other [i-t.io](https://i-t.io) products (such as [Pigeon](https://github.com/INFINITE-TECHNOLOGY/PIGEON)) adds value to your product with Email and SMS features
 - UX
   - `David` is oriented towards less (or ideally NO) typing by user - thus making it easy to interact with using Telegram buttons rather than text commands.
